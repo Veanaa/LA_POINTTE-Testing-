@@ -1,0 +1,253 @@
+.navbar {
+    background: linear-gradient(90deg, #1b1b1b, #373737ff);
+    color: white;
+    display: flex;
+    text-decoration: aliceblue;
+    justify-content: space-between;
+    padding: 12px 20px;
+    font-size: 37px;
+    font-weight: 400;
+    font-style: normal;
+    font-family:'Times New Roman', Times, serif
+}
+
+.nav-links {
+    list-style: none;
+    display: flex;
+    gap: 20px;
+}
+
+.body {
+    background: linear-gradient(235deg, #2b2b2b, #202020);
+    height: auto;
+}
+
+.nav-links li a {
+    text-decoration: none;
+    background-color: #3b3b3b;
+    color: rgb(178, 178, 178);
+    font-size: 35px;
+    border-radius: 20%;
+    font-family: sans-serif;
+}
+
+.nav-links li a:hover {
+    background-color: #585858;
+    color: #ffffff;
+    padding: 4x 4x;
+    font-family: sans-serif;
+}
+
+.logo {
+    color: rgb(255, 255, 255);
+    font-size: 100px;
+    font-family: fantasy;
+    text-decoration: none;
+    font-weight: 400;
+}
+
+.jumbotron {
+    color: rgb(255, 255, 255);
+    height: 30pv;
+    text-align: center;
+    margin-bottom: 60px;
+    font-size: 20px;
+    font-family: Arial, Helvetica, sans-serif;
+    padding: 6px;
+}
+
+.jumbotron h1 {
+    font-size: 50px;
+    font-family: fantasy;
+    margin-bottom: 30px;
+    font-weight: 50px;
+    font-style: normal;
+}
+
+.jumbotron p {
+    font-size: 20px;
+}
+
+.sublogo {
+    font-size: 50px;
+    font-family: sans-serif;
+    margin-bottom: 20px;
+    background: linear-gradient(90deg,#181818, #242424);
+    padding: 25px;
+    width: 300px;
+    color: white;
+    margin: auto;
+}
+
+.container {
+    max-width: 120px;
+    margin: 0 auto;
+    padding: 0 16px;
+}
+
+.bagian-baru-1 {
+    display: grid;
+    grid-template-columns: repeat(6,1fr);
+}
+
+.new-grid-1 {
+    display: grid;
+    grid-template-columns: repeat(3,1fr);
+    gap: 30px;
+    align-items: start;
+}
+
+.card-img {
+    width: 100%;
+    aspect-ratio: 16/9;
+    overflow: hidden;
+}
+
+.card-img img {
+    width: 100%;
+    height: 100%;
+    display: block;
+}
+
+.card {
+    display: block;
+    background: rgb(43, 43, 43);
+    border-radius: 9px;
+    height: 100%;
+    width: 100%;
+    text-decoration: none;
+    color: white;
+    font-family:sans-serif;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+    font-size: 30px;
+}
+
+.card-container {
+    padding: 10px;
+    background: linear-gradient(to bottom, #424242, #2d2d2d);
+    border: #2b2b2b;
+    border-radius: 50px;
+    width: 350px;
+    margin: 10px auto;
+    text-align: center;
+    font-size: 20px;
+}
+
+.card-hover {
+    transform: translateY(-7px);
+}
+
+.footer {
+    background: linear-gradient(to bottom, rgb(56, 56, 56), rgb(36, 36, 36));
+    color: white;
+    padding: 30px 20px 15px;
+}
+
+.footer-container {
+    display: flex;
+    justify-content: space-around;
+    flex-wrap: wrap;
+    gap: 20px;
+    text-align: center;
+    max-width: 900px;
+    margin: 0 auto;
+    text-decoration: none;
+    text-transform: none;
+}
+
+.footer-section {
+    color: white;
+    text-decoration: none;
+    font-family: sans-serif;
+}
+
+.footer-section h3 {
+    margin-bottom: 10px;
+    color: #c5c5c5;
+    font-size: 24px;
+}
+
+.footer-button {
+    text-align: center;
+    margin-top: 20px;
+    margin: auto;
+}
+
+.space1 {
+    height: 20px;
+}
+
+.space2 {
+    height: 50px;
+}
+
+.space3 {
+    height: 100px;
+}
+
+.font {
+    font-family: sans-serif;
+    color : white;
+}
+
+.best {
+    text-align: center;
+    font-size: 20px;
+    font-family: sans-serif;
+    color: white;
+}
+
+.bagian-baru-2 {
+    display: grid;
+    grid-template-columns: repeat(6,1fr);
+}
+
+.new-grid-2 {
+    display: grid;
+    grid-template-columns: repeat(5,1fr);
+    gap: 30px;
+    align-items: start;
+}
+
+.nav-links2 li a {
+    text-decoration: none;
+    background-color: #3b3b3b;
+    color: rgb(178, 178, 178);
+    font-size: 35px;
+    border-radius: 20%;
+    font-family: sans-serif;
+}
+
+.nav-links2 li a:hover {
+    background-color: #585858;
+    color: #ffffff;
+    padding: 4x 4x;
+    font-family: sans-serif;
+}
+
+.search-bar {
+    background: linear-gradient(90deg, #1b1b1b, #434343) ;
+    color: white;
+    display: flex;
+    text-decoration: aliceblue;
+    justify-content: space-between;
+    padding: 12px 20px;
+    font-size: 37px;
+    font-weight: 400;
+    font-style: normal;
+    font-family:'Times New Roman', Times, serif
+}
+
+.nav-links2 {
+    list-style: none;
+    display: flex;
+    gap: 20px;
+}
+
+.search-bar input[type="text"] {
+    padding: 10px;
+    font-size: 16px;
+    border: none;
+    border-radius: 4px;
+    width: 1000px;
+}

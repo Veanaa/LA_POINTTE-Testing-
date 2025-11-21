@@ -1,0 +1,70 @@
+.navbar {
+    background: linear-gradient(90deg, #1b1b1b, #373737ff);
+    color: white;
+    display: flex;
+    text-decoration: aliceblue;
+    justify-content: space-between;
+    padding: 12px 20px;
+    font-size: 37px;
+    font-weight: 400;
+    font-style: normal;
+    font-family:'Times New Roman', Times, serif
+}
+
+.nav-links {
+    list-style: none;
+    display: flex;
+    gap: 20px;
+}
+
+.body {
+    background: linear-gradient(90deg, #222222ff, #3d3d3dff);
+    height: 100%;
+}
+
+.nav-links li a {
+    text-decoration: none;
+    background-color: #3b3b3b;
+    color: rgb(178, 178, 178);
+    font-size: 35px;
+    border-radius: 20%;
+    font-family: sans-serif;
+}
+
+.nav-links li a:hover {
+    background-color: #585858;
+    color: #ffffff;
+    padding: 4x 4x;
+    font-family: sans-serif;
+}
+
+.logo {
+    color: rgb(255, 255, 255);
+    font-size: 100px;
+    font-family: fantasy;
+    text-decoration: none;
+    font-weight: 400;
+}
+
+{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.body-login {
+    min-height: 100pv;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: linear-gradient(90deg, #ff0000ff #0062ffff);
+    animation: gradientBG 20s ease infinite;
+    overflow: hidden;
+}
+
+@keyframes gradientBG {
+    0% { background-position: 0% 50% }
+    50% { background-position: 100% 50% }
+    100% { background-position: 0% 50% }
+}
